@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+
 import AdminLayout from "../../layouts/AdminLayout";
 import api from "../../services/api";
 import type { Device } from "../../types/device";
@@ -9,7 +9,7 @@ import "./DevicesPage.css";
 function DevicesPage() {
 
 
-  const navigate = useNavigate();
+  
 
 
 

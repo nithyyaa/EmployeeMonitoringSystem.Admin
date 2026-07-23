@@ -12,24 +12,6 @@ import {
   Laptop,
 } from "lucide-react";
 
-interface LiveMonitoring {
-
-    employeeId: string;
-
-    employeeNumber: string;
-
-    fullName: string;
-
-    deviceId: string;
-
-    deviceIdentifier: string;
-
-    hostname: string;
-
-    status: string;
-
-    lastActivity: string;
-}
 
 
 
@@ -79,8 +61,7 @@ interface DashboardStats {
 function DashboardPage() {
 
 
-    const [employees, setEmployees] =
-        useState<LiveMonitoring[]>([]);
+   
 
 
 
@@ -126,10 +107,7 @@ function DashboardPage() {
 
 
 
-            const employeesResponse =
-                await api.get<LiveMonitoring[]>(
-                    "/monitoring/live"
-                );
+           
             const statsResponse =
     await api.get<DashboardStats>(
         "/dashboard/stats"
@@ -153,9 +131,7 @@ function DashboardPage() {
 
 
 
-            setEmployees(
-                employeesResponse.data
-            );
+            
             setStats(
     statsResponse.data
 );
