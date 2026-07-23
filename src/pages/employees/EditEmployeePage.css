@@ -1,0 +1,42 @@
+.employee-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    margin-bottom:28px;
+}
+
+.live-status{
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    font-size:14px;
+
+    font-weight:600;
+}
+
+.live-status.active{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+}
+
+.live-status.idle{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+}
+
+.live-status.offline{
+
+    background:#F3F4F6;
+
+    color:#4B5563;
+}

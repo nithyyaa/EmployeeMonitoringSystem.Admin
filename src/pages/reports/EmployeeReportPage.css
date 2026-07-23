@@ -1,0 +1,651 @@
+/* =====================================================
+   PAGE
+===================================================== */
+
+body {
+    background: #f4f7fb;
+}
+
+.min-h-screen {
+    background: #f4f7fb;
+}
+
+.max-w-7xl {
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.page-title {
+
+    font-size: 38px;
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    margin-bottom: 8px;
+
+}
+
+.page-subtitle {
+
+    color: #64748b;
+
+    font-size: 16px;
+
+}
+
+.back-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 18px;
+
+    border-radius: 12px;
+
+    border: none;
+
+    cursor: pointer;
+
+    background: white;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+    transition: .25s;
+
+}
+
+.back-button:hover{
+
+    transform: translateY(-2px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.date-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.date-card label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#64748b;
+
+}
+
+.date-card input{
+
+    border:1px solid #d9dee8;
+
+    padding:10px 14px;
+
+    border-radius:10px;
+
+}
+
+
+
+/* =====================================================
+   EMPLOYEE CARD
+===================================================== */
+
+.employee-card{
+
+    background:white;
+
+    border-radius:28px;
+
+    padding:35px;
+
+    margin-top:25px;
+
+    margin-bottom:35px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+.employee-wrapper{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.avatar{
+
+    width:100px;
+
+    height:100px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#4f46e5,#2563eb);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    box-shadow:0 10px 30px rgba(37,99,235,.35);
+
+}
+
+.employee-name{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+.employee-label{
+
+    margin-top:8px;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
+
+.employee-number{
+
+    font-size:18px;
+
+    margin-top:6px;
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+
+
+/* =====================================================
+   KPI SECTION
+===================================================== */
+
+.kpi-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:24px;
+
+    margin-bottom:35px;
+
+}
+
+.kpi-card{
+
+    border-radius:22px;
+
+    color:white;
+
+    padding:28px;
+
+    transition:.3s;
+
+    cursor:default;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+}
+
+.kpi-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.kpi-card svg{
+
+    margin-bottom:18px;
+
+}
+
+.kpi-title{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.kpi-value{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    margin-top:15px;
+
+}
+
+.sessions{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+}
+
+.active{
+
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+
+}
+
+.idle{
+
+    background:linear-gradient(135deg,#dc2626,#ef4444);
+
+}
+
+.active-events{
+
+    background:linear-gradient(135deg,#d97706,#f59e0b);
+
+}
+
+.idle-events{
+
+    background:linear-gradient(135deg,#7c3aed,#8b5cf6);
+
+}
+
+/* =====================================================
+   REPORT INFO
+===================================================== */
+
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 35px;
+}
+
+.report-card {
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: .25s;
+}
+
+.report-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+.report-card svg {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.report-title {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.report-value {
+    color: #1e293b;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+.timeline-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,.08);
+
+    overflow: hidden;
+
+}
+
+.timeline-header {
+
+    padding: 28px 32px;
+
+    border-bottom: 1px solid #eef2f7;
+
+    background: #fafbfc;
+
+}
+
+.timeline-title {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+}
+
+.timeline-subtitle {
+
+    color: #64748b;
+
+    margin-top: 8px;
+
+}
+
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.timeline-card table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.timeline-card thead {
+
+    background: #f8fafc;
+
+}
+
+.timeline-card th {
+
+    padding: 18px 24px;
+
+    text-align: left;
+
+    color: #475569;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    border-bottom: 1px solid #e2e8f0;
+
+}
+
+.timeline-card td {
+
+    padding: 20px 24px;
+
+    border-bottom: 1px solid #edf2f7;
+
+    color: #334155;
+
+    font-size: 15px;
+
+}
+
+.timeline-card tbody tr {
+
+    transition: .25s;
+
+}
+
+.timeline-card tbody tr:hover {
+
+    background: #f8fbff;
+
+}
+
+.timeline-card tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+
+/* =====================================================
+   BADGES
+===================================================== */
+
+.badge {
+
+    display: inline-block;
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+.badge-active {
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+}
+
+.badge-idle {
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+
+}
+
+.badge-login {
+
+    background: #dbeafe;
+
+    color: #1d4ed8;
+
+}
+
+.badge-logout {
+
+    background: #e2e8f0;
+
+    color: #475569;
+
+}
+
+
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.empty-state {
+
+    text-align: center;
+
+    padding: 60px;
+
+    color: #94a3b8;
+
+    font-size: 16px;
+
+}
+
+
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+.timeline-card::-webkit-scrollbar {
+
+    height: 10px;
+
+}
+
+.timeline-card::-webkit-scrollbar-thumb {
+
+    background: #cbd5e1;
+
+    border-radius: 10px;
+
+}
+
+.timeline-card::-webkit-scrollbar-track {
+
+    background: #f8fafc;
+
+}
+
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:1200px){
+
+    .kpi-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:992px){
+
+    .page-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .employee-wrapper{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .report-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .kpi-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .page-title{
+
+        font-size:30px;
+
+    }
+
+    .employee-name{
+
+        font-size:28px;
+
+    }
+
+    .timeline-card{
+
+        overflow-x:auto;
+
+    }
+
+    .timeline-card table{
+
+        min-width:700px;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .employee-card{
+
+        padding:24px;
+
+    }
+
+    .avatar{
+
+        width:80px;
+
+        height:80px;
+
+        font-size:26px;
+
+    }
+
+    .kpi-value{
+
+        font-size:30px;
+
+    }
+
+}
